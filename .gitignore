@@ -11,3 +11,7 @@
 
 # Package builds (tools/build-package.php)
 /build/
+
+# Development dependencies and PHPUnit cache
+/vendor/
+/.phpunit.cache/
