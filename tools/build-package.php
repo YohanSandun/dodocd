@@ -24,7 +24,10 @@ $_SERVER['SCRIPT_NAME'] = '/index.php';
 require dirname(__DIR__) . '/agent/bootstrap.php';
 
 /** Repository paths that are for development, not for running DodoCD. */
-const DEV_ONLY = ['.github/', 'tools/', 'build/', '.gitignore', '.gitattributes', 'CLAUDE.md', 'CONTRIBUTING.md'];
+const DEV_ONLY = [
+    '.github/', 'tools/', 'build/', 'tests/', 'vendor/', '.gitignore', '.gitattributes', 'CLAUDE.md', 'CONTRIBUTING.md',
+    'composer.json', 'composer.lock', 'phpunit.xml.dist',
+];
 
 function fail(string $message): never
 {
